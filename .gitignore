@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+
+# IDE
+.vscode/
+
+# Data files
+C:\Users\Bemnet\Documents\Nba.txt
+C:\Users\Bemnet\Documents\NBA_DATA.txt
+C:\Users\Bemnet\Documents\NbaScore25_6.txt
